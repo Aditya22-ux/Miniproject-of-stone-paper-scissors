@@ -1,0 +1,1 @@
+# Miniproject-of-stone-paper-scissors
